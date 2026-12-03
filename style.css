@@ -1,0 +1,180 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #142b49;
+}
+
+.hero {
+  background: linear-gradient(135deg, #102b4e, #1d4e79);
+  color: white;
+  text-align: center;
+  padding: 55px 20px 85px;
+}
+
+.brand {
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 14px;
+  color: #b8d9f5;
+  margin-bottom: 12px;
+}
+
+.hero > p:first-of-type {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+
+.intro {
+  max-width: 450px;
+  margin: auto;
+  color: #dbeafe;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 900px;
+  margin: -40px auto 0;
+  padding: 0 16px 40px;
+}
+
+.preview,
+.contact {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 12px 35px rgba(15, 40, 70, 0.09);
+  margin-bottom: 22px;
+}
+
+.preview h2,
+.contact h2 {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.card-container {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(15, 40, 70, 0.16);
+  background: #fff;
+}
+
+#businessCard {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#downloadBtn {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  margin: 28px auto 12px;
+  padding: 16px;
+  border: none;
+  border-radius: 9px;
+  background: #12365d;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#downloadBtn:active {
+  transform: scale(.98);
+}
+
+.format {
+  text-align: center;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.contact-grid a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+  color: #243b56;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.whatsapp {
+  background: #25D366;
+}
+
+.phone {
+  background: #1d4e79;
+}
+
+.email {
+  background: #64748b;
+}
+
+.linkedin {
+  background: #0A66C2;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 550px) {
+  .hero {
+    padding: 42px 18px 70px;
+  }
+
+  .hero h1 {
+    font-size: 25px;
+  }
+
+  .preview,
+  .contact {
+    padding: 18px 12px;
+  }
+
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 22px;
+  }
+}
